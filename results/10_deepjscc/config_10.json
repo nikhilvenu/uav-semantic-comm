@@ -1,0 +1,36 @@
+{
+  "SEED": 42,
+  "BUDGETS_CU": [
+    128,
+    256
+  ],
+  "TRAIN_SNR_DB": [
+    0.0,
+    20.0
+  ],
+  "SNR_GRID_DB": [
+    -10,
+    -5,
+    0,
+    5,
+    10,
+    15,
+    20
+  ],
+  "CHANNELS": [
+    "AWGN",
+    "Rayleigh-block"
+  ],
+  "RECEIVERS": [
+    "ZF",
+    "LMMSE"
+  ],
+  "N_REALIZATIONS": 3,
+  "EPOCHS": 30,
+  "BATCH": 128,
+  "LR": 0.001,
+  "loss": "MSE on pixels (non-generative, task-agnostic)",
+  "checkpoint_selection": "best validation PSNR at 10.0 dB AWGN",
+  "classifier": "notebook 06 pixel classifier (same architecture as the unified model, JPEG-augmented); not retrained on DeepJSCC outputs",
+  "snr_definition": "average received SNR per complex symbol, E|h|^2 = 1"
+}

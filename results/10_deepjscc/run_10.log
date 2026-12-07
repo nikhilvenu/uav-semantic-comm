@@ -1,0 +1,123 @@
+Project dir: /tmp/run10
+Device: cpu
+train (45000, 3, 32, 32) val (5000, 3, 32, 32) test (10000, 3, 32, 32)
+Channel SNR unit test passed
+DeepJSCC 128 cu: 137,039 parameters, 256 real symbols
+DeepJSCC 256 cu: 143,443 parameters, 512 real symbols
+[128 cu] epoch  1/30  train MSE 0.02542  val PSNR@10dB 19.11 dB  10s  (saved)
+[128 cu] epoch  2/30  train MSE 0.01273  val PSNR@10dB 19.91 dB  10s  (saved)
+[128 cu] epoch  3/30  train MSE 0.01092  val PSNR@10dB 20.26 dB  10s  (saved)
+[128 cu] epoch  4/30  train MSE 0.00995  val PSNR@10dB 21.16 dB  10s  (saved)
+[128 cu] epoch  5/30  train MSE 0.00896  val PSNR@10dB 21.77 dB  11s  (saved)
+[128 cu] epoch  6/30  train MSE 0.00830  val PSNR@10dB 22.01 dB  10s  (saved)
+[128 cu] epoch  7/30  train MSE 0.00797  val PSNR@10dB 22.27 dB  10s  (saved)
+[128 cu] epoch  8/30  train MSE 0.00774  val PSNR@10dB 22.21 dB  10s
+[128 cu] epoch  9/30  train MSE 0.00752  val PSNR@10dB 22.38 dB  10s  (saved)
+[128 cu] epoch 10/30  train MSE 0.00730  val PSNR@10dB 22.45 dB  10s  (saved)
+[128 cu] epoch 11/30  train MSE 0.00712  val PSNR@10dB 22.84 dB  10s  (saved)
+[128 cu] epoch 12/30  train MSE 0.00702  val PSNR@10dB 22.87 dB  10s  (saved)
+[128 cu] epoch 13/30  train MSE 0.00684  val PSNR@10dB 22.98 dB  10s  (saved)
+[128 cu] epoch 14/30  train MSE 0.00678  val PSNR@10dB 23.02 dB  10s  (saved)
+[128 cu] epoch 15/30  train MSE 0.00665  val PSNR@10dB 23.13 dB  10s  (saved)
+[128 cu] epoch 16/30  train MSE 0.00659  val PSNR@10dB 23.15 dB  11s  (saved)
+[128 cu] epoch 17/30  train MSE 0.00649  val PSNR@10dB 23.17 dB  10s  (saved)
+[128 cu] epoch 18/30  train MSE 0.00647  val PSNR@10dB 23.30 dB  10s  (saved)
+[128 cu] epoch 19/30  train MSE 0.00640  val PSNR@10dB 23.32 dB  10s  (saved)
+[128 cu] epoch 20/30  train MSE 0.00636  val PSNR@10dB 23.37 dB  10s  (saved)
+[128 cu] epoch 21/30  train MSE 0.00634  val PSNR@10dB 23.37 dB  10s  (saved)
+[128 cu] epoch 22/30  train MSE 0.00629  val PSNR@10dB 23.39 dB  10s  (saved)
+[128 cu] epoch 23/30  train MSE 0.00621  val PSNR@10dB 23.44 dB  10s  (saved)
+[128 cu] epoch 24/30  train MSE 0.00621  val PSNR@10dB 23.49 dB  10s  (saved)
+[128 cu] epoch 25/30  train MSE 0.00622  val PSNR@10dB 23.49 dB  10s
+[128 cu] epoch 26/30  train MSE 0.00617  val PSNR@10dB 23.51 dB  10s  (saved)
+[128 cu] epoch 27/30  train MSE 0.00616  val PSNR@10dB 23.53 dB  10s  (saved)
+[128 cu] epoch 28/30  train MSE 0.00615  val PSNR@10dB 23.54 dB  10s  (saved)
+[128 cu] epoch 29/30  train MSE 0.00618  val PSNR@10dB 23.55 dB  10s  (saved)
+[128 cu] epoch 30/30  train MSE 0.00616  val PSNR@10dB 23.55 dB  10s  (saved)
+[256 cu] epoch  1/30  train MSE 0.02534  val PSNR@10dB 19.40 dB  10s  (saved)
+[256 cu] epoch  2/30  train MSE 0.01166  val PSNR@10dB 20.59 dB  10s  (saved)
+[256 cu] epoch  3/30  train MSE 0.00971  val PSNR@10dB 21.27 dB  10s  (saved)
+[256 cu] epoch  4/30  train MSE 0.00852  val PSNR@10dB 22.03 dB  10s  (saved)
+[256 cu] epoch  5/30  train MSE 0.00772  val PSNR@10dB 22.29 dB  10s  (saved)
+[256 cu] epoch  6/30  train MSE 0.00697  val PSNR@10dB 22.77 dB  11s  (saved)
+[256 cu] epoch  7/30  train MSE 0.00653  val PSNR@10dB 22.98 dB  10s  (saved)
+[256 cu] epoch  8/30  train MSE 0.00616  val PSNR@10dB 23.38 dB  10s  (saved)
+[256 cu] epoch  9/30  train MSE 0.00590  val PSNR@10dB 23.54 dB  10s  (saved)
+[256 cu] epoch 10/30  train MSE 0.00569  val PSNR@10dB 23.66 dB  11s  (saved)
+[256 cu] epoch 11/30  train MSE 0.00556  val PSNR@10dB 23.80 dB  11s  (saved)
+[256 cu] epoch 12/30  train MSE 0.00545  val PSNR@10dB 23.82 dB  11s  (saved)
+[256 cu] epoch 13/30  train MSE 0.00536  val PSNR@10dB 24.00 dB  10s  (saved)
+[256 cu] epoch 14/30  train MSE 0.00523  val PSNR@10dB 24.10 dB  10s  (saved)
+[256 cu] epoch 15/30  train MSE 0.00517  val PSNR@10dB 24.10 dB  10s  (saved)
+[256 cu] epoch 16/30  train MSE 0.00506  val PSNR@10dB 24.27 dB  10s  (saved)
+[256 cu] epoch 17/30  train MSE 0.00498  val PSNR@10dB 24.38 dB  10s  (saved)
+[256 cu] epoch 18/30  train MSE 0.00490  val PSNR@10dB 24.33 dB  10s
+[256 cu] epoch 19/30  train MSE 0.00487  val PSNR@10dB 24.43 dB  10s  (saved)
+[256 cu] epoch 20/30  train MSE 0.00481  val PSNR@10dB 24.48 dB  10s  (saved)
+[256 cu] epoch 21/30  train MSE 0.00479  val PSNR@10dB 24.53 dB  10s  (saved)
+[256 cu] epoch 22/30  train MSE 0.00473  val PSNR@10dB 24.57 dB  10s  (saved)
+[256 cu] epoch 23/30  train MSE 0.00472  val PSNR@10dB 24.57 dB  10s
+[256 cu] epoch 24/30  train MSE 0.00471  val PSNR@10dB 24.56 dB  11s
+[256 cu] epoch 25/30  train MSE 0.00467  val PSNR@10dB 24.65 dB  10s  (saved)
+[256 cu] epoch 26/30  train MSE 0.00464  val PSNR@10dB 24.67 dB  11s  (saved)
+[256 cu] epoch 27/30  train MSE 0.00465  val PSNR@10dB 24.67 dB  10s  (saved)
+[256 cu] epoch 28/30  train MSE 0.00463  val PSNR@10dB 24.70 dB  10s  (saved)
+[256 cu] epoch 29/30  train MSE 0.00463  val PSNR@10dB 24.70 dB  10s  (saved)
+[256 cu] epoch 30/30  train MSE 0.00461  val PSNR@10dB 24.70 dB  10s  (saved)
+Pixel classifier on clean test images: 77.97% (notebook 06: 77.97%)
+done: 128 cu, AWGN, ZF
+done: 128 cu, Rayleigh-block, ZF
+done: 128 cu, Rayleigh-block, LMMSE
+done: 256 cu, AWGN, ZF
+done: 256 cu, Rayleigh-block, ZF
+done: 256 cu, Rayleigh-block, LMMSE
+ budget_cu  real_symbols        channel receiver  snr_db  accuracy  accuracy_std  psnr_db  pixel_classifier_clean_accuracy
+       128           256           AWGN       ZF     -10     15.80          0.22    13.01                            77.97
+       128           256           AWGN       ZF      -5     24.04          0.36    15.97                            77.97
+       128           256           AWGN       ZF       0     38.81          0.38    18.91                            77.97
+       128           256           AWGN       ZF       5     52.71          0.58    21.62                            77.97
+       128           256           AWGN       ZF      10     59.60          0.38    23.56                            77.97
+       128           256           AWGN       ZF      15     61.81          0.16    24.57                            77.97
+       128           256           AWGN       ZF      20     62.60          0.15    24.96                            77.97
+       128           256 Rayleigh-block    LMMSE     -10     11.80          0.37    13.07                            77.97
+       128           256 Rayleigh-block    LMMSE      -5     15.42          0.32    14.25                            77.97
+       128           256 Rayleigh-block    LMMSE       0     25.98          0.29    16.47                            77.97
+       128           256 Rayleigh-block    LMMSE       5     40.54          0.68    19.33                            77.97
+       128           256 Rayleigh-block    LMMSE      10     52.32          0.54    21.91                            77.97
+       128           256 Rayleigh-block    LMMSE      15     58.60          0.52    23.56                            77.97
+       128           256 Rayleigh-block    LMMSE      20     61.29          0.22    24.47                            77.97
+       128           256 Rayleigh-block       ZF     -10     15.43          0.26    11.92                            77.97
+       128           256 Rayleigh-block       ZF      -5     22.09          0.31    14.59                            77.97
+       128           256 Rayleigh-block       ZF       0     33.23          0.29    17.45                            77.97
+       128           256 Rayleigh-block       ZF       5     45.34          0.62    20.11                            77.97
+       128           256 Rayleigh-block       ZF      10     54.14          0.35    22.29                            77.97
+       128           256 Rayleigh-block       ZF      15     59.06          0.41    23.71                            77.97
+       128           256 Rayleigh-block       ZF      20     61.48          0.14    24.51                            77.97
+       256           512           AWGN       ZF     -10     18.23          0.18    13.56                            77.97
+       256           512           AWGN       ZF      -5     31.10          0.04    17.00                            77.97
+       256           512           AWGN       ZF       0     49.60          0.37    20.34                            77.97
+       256           512           AWGN       ZF       5     60.49          0.11    23.06                            77.97
+       256           512           AWGN       ZF      10     64.16          0.17    24.73                            77.97
+       256           512           AWGN       ZF      15     65.46          0.12    25.48                            77.97
+       256           512           AWGN       ZF      20     65.96          0.08    25.76                            77.97
+       256           512 Rayleigh-block    LMMSE     -10     12.69          0.32    13.65                            77.97
+       256           512 Rayleigh-block    LMMSE      -5     20.21          0.30    15.13                            77.97
+       256           512 Rayleigh-block    LMMSE       0     34.88          0.22    17.60                            77.97
+       256           512 Rayleigh-block    LMMSE       5     50.88          0.16    20.48                            77.97
+       256           512 Rayleigh-block    LMMSE      10     59.42          0.15    22.95                            77.97
+       256           512 Rayleigh-block    LMMSE      15     63.45          0.11    24.51                            77.97
+       256           512 Rayleigh-block    LMMSE      20     65.10          0.28    25.30                            77.97
+       256           512 Rayleigh-block       ZF     -10     15.55          0.22    11.54                            77.97
+       256           512 Rayleigh-block       ZF      -5     23.68          0.21    14.52                            77.97
+       256           512 Rayleigh-block       ZF       0     37.44          0.18    17.79                            77.97
+       256           512 Rayleigh-block       ZF       5     50.33          0.46    20.77                            77.97
+       256           512 Rayleigh-block       ZF      10     58.93          0.17    23.07                            77.97
+       256           512 Rayleigh-block       ZF      15     63.34          0.14    24.53                            77.97
+       256           512 Rayleigh-block       ZF      20     64.82          0.23    25.30                            77.97
+Files in /tmp/run10/results/10_deepjscc
+   config_10.json
+   deepjscc_baseline.csv
+   deepjscc_eval_raw.csv
+   deepjscc_reconstructions.png
+   deepjscc_training_history.csv
+   deepjscc_vs_baselines.png

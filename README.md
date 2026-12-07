@@ -32,7 +32,8 @@ Notebooks run in Colab against the team Drive folder `ECE527_Project5` (paths un
 | `notebooks/07_terminal/` | Terminal version of notebook 07 (evaluation only, needs the trained checkpoints) |
 | `notebooks/08_Complexity.ipynb`, `notebooks/08_terminal/` | Parameters, FLOPs, batch-1 latency (UAV side vs ground side), JPEG codec time, airtime and transmit energy |
 | `notebooks/09_CSI_Aware_Fallback.ipynb`, `notebooks/09_terminal/` | Confidence, CSI and random fallback under AWGN and block Rayleigh, ZF vs LMMSE receiver, diversity gain of block 2 |
+| `notebooks/10_DeepJSCC_Baseline.ipynb`, `notebooks/10_terminal/` | Small DeepJSCC autoencoder baseline (MSE-trained, 128/256 channel uses) classified by the notebook 06 pixel classifier |
 | `results/*.csv`, `results/*.png` | Results from notebooks 1–5 (accuracy vs SNR, rate comparison, VAE reconstruction, fallback, unified model, training histories) |
-| `results/06_jpeg_baseline/`, `results/07_rayleigh_learned/`, `results/08_complexity/`, `results/09_csi_fallback/` | CSVs, figures, configs and run logs from notebooks 06–09 |
+| `results/06_jpeg_baseline/`, `results/07_rayleigh_learned/`, `results/08_complexity/`, `results/09_csi_fallback/`, `results/10_deepjscc/` | CSVs, figures, configs and run logs from notebooks 06–10 |
 
 Datasets and model checkpoints (`.pth`, except the two small training-history files) are not in git; they live in the team Google Drive folder (`checkpoints/` and `results/`).
