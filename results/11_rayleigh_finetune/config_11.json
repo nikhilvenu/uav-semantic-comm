@@ -1,0 +1,42 @@
+{
+  "SEED": 42,
+  "EPOCHS": 8,
+  "TRAIN_SNR_DB": [
+    0.0,
+    20.0
+  ],
+  "P_RAYLEIGH": 0.5,
+  "TRAIN_RECEIVER": "LMMSE",
+  "LR_FULL": 0.0001,
+  "LR_CLF": 0.001,
+  "BATCH": 128,
+  "SNR_GRID_DB": [
+    -10,
+    -5,
+    0,
+    5,
+    10,
+    15,
+    20
+  ],
+  "CHANNELS": [
+    "AWGN",
+    "Rayleigh-block",
+    "Rayleigh-fast"
+  ],
+  "RECEIVERS": [
+    "ZF",
+    "LMMSE"
+  ],
+  "N_REALIZATIONS": 3,
+  "variants": {
+    "original": "notebook 05 checkpoint, unchanged",
+    "ft_classifier": "encoder frozen (UAV side unchanged), ground classifier fine-tuned, 50% block Rayleigh",
+    "ft_full": "encoder and classifier fine-tuned, 50% block Rayleigh",
+    "ft_full_awgn": "control: same as ft_full but AWGN only, separates extra training from fading"
+  },
+  "loss": "cross-entropy averaged over the 256 and 512 modes, as in notebook 05",
+  "checkpoint_selection": "best mean validation accuracy over {AWGN, block Rayleigh} x {256, 512} at 10 dB",
+  "fading": "block: one h ~ CN(0,1) per 256-real block (128 complex uses); fast: one h per complex use",
+  "snr_definition": "average received SNR per complex symbol, E|h|^2 = 1"
+}
