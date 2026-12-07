@@ -13,15 +13,25 @@ We compare against a conventional compression + channel coding pipeline and a no
 References
 E. Grassucci, S. Barbarossa, and D. Comminiello, "Generative Semantic Communication: Diffusion Models Beyond Bit Recovery," IEEE Transactions on Cognitive Communications and Networking, vol. 12, pp. 8171-8185, 2026.
 
-## Repository layout (Nikhil's workstream)
+## Repository layout
+
+Notebooks run in Colab against the team Drive folder `ECE527_Project5` (paths under `/content/drive/MyDrive/ECE527_Project5`).
 
 | Path | What it is |
 |---|---|
+| `ECE527_Project.ipynb` | Original end-to-end semantic communication pipeline |
+| `ECE627_Project_Proposal.md` | Project proposal |
+| `notebooks/ECE527-Basic_Semantic_Comms.ipynb` | Notebook 1: semantic encoder + classifier over AWGN, 256-symbol latent |
+| `notebooks/SemanticRateComparison.ipynb` | Notebook 2: 512-symbol model and 256 vs 512 symbol rate comparison |
+| `notebooks/03_Generative_Receiver.ipynb` | Conditional VAE generative receiver and reconstruction vs SNR |
+| `notebooks/04_Mission_Aware_Adaptation.ipynb` | Mission-aware rate adaptation and confidence-based fallback |
+| `notebooks/05_Unified_Adaptive_Semantic_Encoder.ipynb` | Unified adaptive encoder (256/512 modes in one model) |
 | `notebooks/06_JPEG_Channel_Coded_Baseline.ipynb` | JPEG + channel-coded baseline vs the unified semantic model, matched by complex channel uses (AWGN and block Rayleigh) |
 | `notebooks/06_terminal/` | Same experiment as a terminal script (`python run_06_jpeg_baseline.py --project-dir <dir>`), plus `requirements.txt` |
 | `notebooks/07_Rayleigh_and_Learned_Baselines.ipynb` | Unified and separately trained 256/512 models under AWGN, block and fast Rayleigh fading, with calibration (ECE) |
 | `notebooks/07_terminal/` | Terminal version of notebook 07 (evaluation only, needs the trained checkpoints) |
 | `notebooks/08_Complexity.ipynb`, `notebooks/08_terminal/` | Parameters, FLOPs, batch-1 latency (UAV side vs ground side), JPEG codec time, airtime and transmit energy |
-| `results/06_jpeg_baseline/`, `results/07_rayleigh_learned/`, `results/08_complexity/` | CSVs, figures, configs and run logs from the runs |
+| `results/*.csv`, `results/*.png` | Results from notebooks 1–5 (accuracy vs SNR, rate comparison, VAE reconstruction, fallback, unified model, training histories) |
+| `results/06_jpeg_baseline/`, `results/07_rayleigh_learned/`, `results/08_complexity/` | CSVs, figures, configs and run logs from notebooks 06–08 |
 
-Datasets and `.pth` checkpoints are not in git; they live in the team Google Drive folder (`checkpoints/` and `results/`).
+Datasets and model checkpoints (`.pth`, except the two small training-history files) are not in git; they live in the team Google Drive folder (`checkpoints/` and `results/`).

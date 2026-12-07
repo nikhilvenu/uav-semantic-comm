@@ -1,0 +1,3 @@
+Mission priority,SNR (dB),Images,Initial accuracy (%),Final accuracy (%),Fallback rate (%),Average symbols
+normal,10,500,80.4,81.6,31.6,417.792
+high,10,500,76.4,76.6,34.4,688.128
