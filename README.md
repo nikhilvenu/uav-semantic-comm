@@ -12,3 +12,15 @@ We compare against a conventional compression + channel coding pipeline and a no
 
 References
 E. Grassucci, S. Barbarossa, and D. Comminiello, "Generative Semantic Communication: Diffusion Models Beyond Bit Recovery," IEEE Transactions on Cognitive Communications and Networking, vol. 12, pp. 8171-8185, 2026.
+
+## Repository layout (Nikhil's workstream)
+
+| Path | What it is |
+|---|---|
+| `notebooks/06_JPEG_Channel_Coded_Baseline.ipynb` | JPEG + channel-coded baseline vs the unified semantic model, matched by complex channel uses (AWGN and block Rayleigh) |
+| `notebooks/06_terminal/` | Same experiment as a terminal script (`python run_06_jpeg_baseline.py --project-dir <dir>`), plus `requirements.txt` |
+| `notebooks/07_Rayleigh_and_Learned_Baselines.ipynb` | Unified and separately trained 256/512 models under AWGN, block and fast Rayleigh fading, with calibration (ECE) |
+| `notebooks/07_terminal/` | Terminal version of notebook 07 (evaluation only, needs the trained checkpoints) |
+| `results/06_jpeg_baseline/`, `results/07_rayleigh_learned/` | CSVs, figures, configs and run logs from the runs |
+
+Datasets and `.pth` checkpoints are not in git; they live in the team Google Drive folder (`checkpoints/` and `results/`).

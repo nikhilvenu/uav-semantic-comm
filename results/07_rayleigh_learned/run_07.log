@@ -1,0 +1,74 @@
+Project dir: /tmp/run07
+Device: cpu
+Test images: (10000, 3, 32, 32)
+Loaded checkpoints/best_unified_semantic_model.pth (epoch 13)
+Loaded checkpoints/best_semantic_model_256.pth (epoch 15)
+Loaded checkpoints/best_semantic_model_512.pth (epoch 12)
+AWGN            target  -10 dB | measured -10.00 dB
+AWGN            target    0 dB | measured   0.00 dB
+AWGN            target   10 dB | measured  10.01 dB
+AWGN            target   20 dB | measured  20.00 dB
+Rayleigh-block  target  -10 dB | measured  -9.94 dB
+Rayleigh-block  target    0 dB | measured   0.07 dB
+Rayleigh-block  target   10 dB | measured  10.00 dB
+Rayleigh-block  target   20 dB | measured  20.03 dB
+Rayleigh-fast   target  -10 dB | measured -10.00 dB
+Rayleigh-fast   target    0 dB | measured  -0.01 dB
+Rayleigh-fast   target   10 dB | measured   9.99 dB
+Rayleigh-fast   target   20 dB | measured  19.99 dB
+unified_256   AWGN            done (1s)
+unified_256   Rayleigh-block  done (1s)
+unified_256   Rayleigh-fast   done (2s)
+unified_512   AWGN            done (3s)
+unified_512   Rayleigh-block  done (4s)
+unified_512   Rayleigh-fast   done (6s)
+separate_256  AWGN            done (6s)
+separate_256  Rayleigh-block  done (6s)
+separate_256  Rayleigh-fast   done (7s)
+separate_512  AWGN            done (8s)
+separate_512  Rayleigh-block  done (9s)
+separate_512  Rayleigh-fast   done (10s)
+snr_db                         -10    -5      0      5      10     15     20
+system       channel                                                        
+separate_256 AWGN            62.31  73.00  76.96  77.92  78.31  78.58  78.50
+             Rayleigh-block  53.20  65.13  72.20  75.87  77.56  78.17  78.42
+             Rayleigh-fast   33.27  50.61  65.77  73.47  76.60  77.88  78.29
+separate_512 AWGN            67.36  74.44  76.64  77.54  77.70  77.71  77.69
+             Rayleigh-block  55.41  66.34  72.95  75.74  76.96  77.31  77.71
+             Rayleigh-fast   39.57  56.12  68.71  74.29  76.55  77.33  77.61
+unified_256  AWGN            63.03  73.48  77.03  78.21  78.43  78.52  78.57
+             Rayleigh-block  53.21  65.89  72.71  76.16  77.48  78.22  78.48
+             Rayleigh-fast   34.01  51.83  66.59  73.97  77.08  78.03  78.35
+unified_512  AWGN            63.39  73.47  77.34  78.44  78.72  78.79  78.83
+             Rayleigh-block  50.89  64.34  72.24  76.28  77.57  78.58  78.78
+             Rayleigh-fast   33.54  51.17  66.36  74.00  77.22  78.25  78.56
+256 sym,  0 dB: NB5 76.80% | here 77.03% | diff +0.23
+256 sym,  5 dB: NB5 77.99% | here 78.21% | diff +0.21
+256 sym, 10 dB: NB5 78.40% | here 78.43% | diff +0.03
+256 sym, 15 dB: NB5 78.46% | here 78.52% | diff +0.06
+256 sym, 20 dB: NB5 78.55% | here 78.57% | diff +0.02
+512 sym,  0 dB: NB5 77.23% | here 77.34% | diff +0.10
+512 sym,  5 dB: NB5 78.24% | here 78.44% | diff +0.19
+512 sym, 10 dB: NB5 78.66% | here 78.72% | diff +0.07
+512 sym, 15 dB: NB5 78.80% | here 78.79% | diff -0.01
+512 sym, 20 dB: NB5 78.89% | here 78.83% | diff -0.06
+ -10 dB | unified_256 AWGN:  63.0% | unified_256 block:  53.2% | unified_256 fast:  34.0% | unified_512 AWGN:  63.4% | unified_512 block:  50.9% | unified_512 fast:  33.5%
+  -5 dB | unified_256 AWGN:  73.5% | unified_256 block:  65.9% | unified_256 fast:  51.8% | unified_512 AWGN:  73.5% | unified_512 block:  64.3% | unified_512 fast:  51.2%
+   0 dB | unified_256 AWGN:  77.0% | unified_256 block:  72.7% | unified_256 fast:  66.6% | unified_512 AWGN:  77.3% | unified_512 block:  72.2% | unified_512 fast:  66.4%
+  10 dB | unified_256 AWGN:  78.4% | unified_256 block:  77.5% | unified_256 fast:  77.1% | unified_512 AWGN:  78.7% | unified_512 block:  77.6% | unified_512 fast:  77.2%
+  20 dB | unified_256 AWGN:  78.6% | unified_256 block:  78.5% | unified_256 fast:  78.4% | unified_512 AWGN:  78.8% | unified_512 block:  78.8% | unified_512 fast:  78.6%
+
+Rayleigh-block loss vs AWGN at 10 dB:
+  unified_256    0.95 pp (fast fading:  1.35 pp)
+  unified_512    1.16 pp (fast fading:  1.51 pp)
+  separate_256   0.75 pp (fast fading:  1.71 pp)
+  separate_512   0.73 pp (fast fading:  1.15 pp)
+
+Files in /tmp/run07/results/07_rayleigh_learned
+   all_methods_accuracy_vs_snr.png
+   config_07.json
+   learned_baseline_matched.csv
+   learned_channel_eval_all.csv
+   rayleigh_unified.csv
+   unified_per_image_predictions.npz
+   unified_reliability_vs_snr.png

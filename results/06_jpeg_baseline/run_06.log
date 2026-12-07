@@ -1,0 +1,120 @@
+Project dir: ~/ECE527_Project5_local
+Results go to: ~/ECE527_Project5_local/results/06_jpeg_baseline
+Device: mps
+MCS efficiencies (bits/complex use): [0.25, 0.5, 1.0, 1.5, 2.0, 3.0, 4.0, 4.5, 5.0]
+train (45000, 32, 32, 3) val (5000, 32, 32, 3) test (10000, 32, 32, 3) uint8
+q=50: payload 1856 bits, whole file 6856 bits, header 5000 bits, PSNR 26.16 dB
+Encode+decode time: 0.071 ms per image (CPU, PIL)
+ quality  payload_bits_mean  payload_bits_std  payload_bits_p5  payload_bits_p50  payload_bits_p95  payload_bits_max  header_bits_mean  file_bits_mean  payload_bpp  psnr_db_mean  min_complex_uses_at_10dB_ideal
+       5             367.80             81.68            232.0             368.0             504.0               696            5000.0         5367.80         0.36         20.91                          107.19
+      10             594.16            128.08            376.0             600.0             800.0              1000            5000.0         5594.16         0.58         23.34                          172.62
+      20             930.33            186.47            608.0             944.0            1216.0              1528            5000.0         5930.33         0.91         25.58                          269.79
+      30            1192.77            229.36            792.0            1208.0            1536.0              1904            5000.0         6192.77         1.16         26.82                          345.65
+      50            1609.46            300.45           1096.0            1624.0            2064.0              2560            5000.0         6609.46         1.57         28.34                          466.10
+      75            2362.31            427.28           1624.0            2392.0            3016.0              3760            5000.0         7362.31         2.31         30.48                          683.73
+      90            3855.74            652.64           2727.6            3904.0            4848.0              5904            5000.0         8855.74         3.77         33.72                         1115.43
+Pixel classifier parameters: 2,603,274
+Unified checkpoint not found; skipping the cross-check.
+Epoch 01 | loss 1.4808 | train 46.43% | val clean 58.94% q5 43.54% | mean 54.86% | 14s
+Epoch 02 | loss 1.0635 | train 62.47% | val clean 64.68% q5 48.46% | mean 59.27% | 14s
+Epoch 03 | loss 0.9144 | train 67.95% | val clean 63.62% q5 46.86% | mean 57.06% | 14s
+Epoch 04 | loss 0.8261 | train 71.12% | val clean 71.74% q5 49.44% | mean 65.24% | 14s
+Epoch 05 | loss 0.7567 | train 73.60% | val clean 70.24% q5 48.12% | mean 62.44% | 13s
+Epoch 06 | loss 0.6977 | train 75.95% | val clean 67.14% q5 43.94% | mean 60.84% | 13s
+Epoch 07 | loss 0.6303 | train 77.84% | val clean 75.62% q5 50.12% | mean 68.16% | 15s
+Epoch 08 | loss 0.5920 | train 79.49% | val clean 77.90% q5 53.50% | mean 71.14% | 15s
+Epoch 09 | loss 0.5495 | train 80.79% | val clean 75.78% q5 51.08% | mean 68.70% | 14s
+Epoch 10 | loss 0.5014 | train 82.39% | val clean 75.80% q5 52.86% | mean 68.76% | 14s
+Epoch 11 | loss 0.4645 | train 84.10% | val clean 76.60% q5 51.80% | mean 69.16% | 14s
+Epoch 12 | loss 0.4206 | train 85.36% | val clean 74.98% q5 50.64% | mean 68.52% | 14s
+Epoch 13 | loss 0.4003 | train 86.14% | val clean 78.02% q5 53.94% | mean 71.54% | 13s
+Epoch 14 | loss 0.3644 | train 87.48% | val clean 77.58% q5 53.22% | mean 70.69% | 14s
+Epoch 15 | loss 0.3300 | train 88.71% | val clean 78.56% q5 53.38% | mean 71.47% | 14s
+Best epoch 13 with mean val score 71.54%
+quality  accuracy_pct  payload_bits_mean  psnr_db_mean
+  clean         77.97                NaN           NaN
+      5         53.24             367.80         20.91
+     10         64.38             594.16         23.34
+     20         70.80             930.33         25.58
+     30         73.05            1192.77         26.82
+     50         75.13            1609.46         28.34
+     75         76.30            2362.31         30.48
+     90         77.46            3855.74         33.72
+ -10 dB | capacity 0.138 | AWGN MCS: none
+  -5 dB | capacity 0.396 | AWGN MCS: BPSK 1/4
+   0 dB | capacity 1.000 | AWGN MCS: QPSK 1/2
+   5 dB | capacity 2.057 | AWGN MCS: 16-QAM 1/2
+  10 dB | capacity 3.459 | AWGN MCS: 16-QAM 3/4
+  15 dB | capacity 5.028 | AWGN MCS: 64-QAM 5/6
+  20 dB | capacity 6.658 | AWGN MCS: 64-QAM 5/6
+       channel  complex_channel_uses  real_symbol_equiv  snr_db        mcs  eta_bits_per_use  accuracy_pct  accuracy_std  delivered_pct  fits_budget_pct  mean_quality_if_fit
+          AWGN                   128                256     -10       none              0.00         10.13          0.22           0.00             0.00                  NaN
+          AWGN                   128                256      -5   BPSK 1/4              0.25          9.73          0.06           0.00             0.00                  NaN
+          AWGN                   128                256       0   QPSK 1/2              1.00         10.01          0.06           0.00             0.00                  NaN
+          AWGN                   128                256       5 16-QAM 1/2              2.00         13.37          0.18           7.97             7.97                 5.33
+          AWGN                   128                256      10 16-QAM 3/4              3.00         31.66          0.29          55.51            55.51                 5.55
+          AWGN                   128                256      15 64-QAM 5/6              5.00         60.44          0.01          99.93            99.93                 8.95
+          AWGN                   128                256      20 64-QAM 5/6              5.00         60.44          0.01          99.93            99.93                 8.95
+          AWGN                   256                512     -10       none              0.00          9.85          0.08           0.00             0.00                  NaN
+          AWGN                   256                512      -5   BPSK 1/4              0.25          9.93          0.13           0.00             0.00                  NaN
+          AWGN                   256                512       0   QPSK 1/2              1.00         13.38          0.21           7.97             7.97                 5.33
+          AWGN                   256                512       5 16-QAM 1/2              2.00         53.56          0.05          95.81            95.81                 6.56
+          AWGN                   256                512      10 16-QAM 3/4              3.00         65.25          0.00         100.00           100.00                11.94
+          AWGN                   256                512      15 64-QAM 5/6              5.00         72.66          0.00         100.00           100.00                28.95
+          AWGN                   256                512      20 64-QAM 5/6              5.00         72.66          0.00         100.00           100.00                28.95
+Rayleigh-block                   128                256     -10   QPSK 3/4              1.50         10.22          0.22           0.00             1.08                 5.09
+Rayleigh-block                   128                256      -5   QPSK 3/4              1.50          9.86          0.09           0.00             1.08                 5.09
+Rayleigh-block                   128                256       0 16-QAM 1/2              2.00         10.04          0.28           0.44             7.97                 5.33
+Rayleigh-block                   128                256       5 16-QAM 3/4              3.00         12.29          0.39           6.06            55.51                 5.55
+Rayleigh-block                   128                256      10 16-QAM 3/4              3.00         20.67          0.22          27.53            55.51                 5.55
+Rayleigh-block                   128                256      15 64-QAM 2/3              4.00         36.84          0.26          59.69            95.81                 6.56
+Rayleigh-block                   128                256      20 64-QAM 3/4              4.50         48.55          0.19          80.06            99.33                 7.59
+Rayleigh-block                   256                512     -10   QPSK 1/2              1.00          9.94          0.22           0.00             7.97                 5.33
+Rayleigh-block                   256                512      -5   QPSK 1/2              1.00         10.37          0.23           0.33             7.97                 5.33
+Rayleigh-block                   256                512       0   QPSK 3/4              1.50         13.19          0.37           9.08            55.51                 5.55
+Rayleigh-block                   256                512       5 16-QAM 1/2              2.00         27.06          0.29          37.31            95.81                 6.56
+Rayleigh-block                   256                512      10 16-QAM 1/2              2.00         42.16          0.14          70.98            95.81                 6.56
+Rayleigh-block                   256                512      15 16-QAM 3/4              3.00         54.28          0.17          80.01           100.00                11.94
+Rayleigh-block                   256                512      20 16-QAM 3/4              3.00         61.54          0.48          93.17           100.00                11.94
+ snr_db  quality        mcs  mean_complex_uses  p95_complex_uses  accuracy_pct
+      0        5   QPSK 1/2              370.8             507.0          53.2
+      0       10   QPSK 1/2              597.2             803.0          64.4
+      0       20   QPSK 1/2              933.3            1219.0          70.8
+      0       30   QPSK 1/2             1195.8            1539.0          73.0
+      0       50   QPSK 1/2             1612.5            2067.0          75.1
+      0       75   QPSK 1/2             2365.3            3019.0          76.3
+      0       90   QPSK 1/2             3858.7            4851.0          77.5
+     10        5 16-QAM 3/4              123.9             169.0          53.2
+     10       10 16-QAM 3/4              199.4             268.0          64.4
+     10       20 16-QAM 3/4              311.4             407.0          70.8
+     10       30 16-QAM 3/4              398.9             513.0          73.0
+     10       50 16-QAM 3/4              537.8             689.0          75.1
+     10       75 16-QAM 3/4              788.8            1007.0          76.3
+     10       90 16-QAM 3/4             1286.6            1617.0          77.5
+Clean-image pixel classifier accuracy: 77.97%
+JPEG header (not transmitted) mean: 5000 bits; q=5 payload mean: 368 bits
+JPEG codec time: 0.071 ms per image (CPU)
+
+Matched-budget accuracy at 10 dB and 0 dB:
+       channel  complex_channel_uses  snr_db        mcs  accuracy_pct  delivered_pct  mean_quality_if_fit
+          AWGN                   128       0   QPSK 1/2         10.01           0.00                  NaN
+          AWGN                   128      10 16-QAM 3/4         31.66          55.51                 5.55
+          AWGN                   256       0   QPSK 1/2         13.38           7.97                 5.33
+          AWGN                   256      10 16-QAM 3/4         65.25         100.00                11.94
+Rayleigh-block                   128       0 16-QAM 1/2         10.04           0.44                 5.33
+Rayleigh-block                   128      10 16-QAM 3/4         20.67          27.53                 5.55
+Rayleigh-block                   256       0   QPSK 3/4         13.19           9.08                 5.55
+Rayleigh-block                   256      10 16-QAM 1/2         42.16          70.98                 6.56
+
+Files in ~/ECE527_Project5_local/results/06_jpeg_baseline
+   config_06.json
+   jpeg_accuracy_by_quality.csv
+   jpeg_accuracy_vs_channel_uses_awgn.csv
+   jpeg_baseline_awgn.csv
+   jpeg_baseline_rayleigh.csv
+   jpeg_per_image_bits_test.npz
+   jpeg_per_image_correct_test.npz
+   jpeg_rate_table.csv
+   jpeg_vs_semantic_accuracy_vs_channel_uses.png
+   jpeg_vs_semantic_accuracy_vs_snr.png
+   pixel_classifier_history.csv

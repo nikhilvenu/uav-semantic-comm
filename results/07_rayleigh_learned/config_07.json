@@ -1,0 +1,22 @@
+{
+  "SEED": 42,
+  "SNR_GRID_DB": [
+    -10,
+    -5,
+    0,
+    5,
+    10,
+    15,
+    20
+  ],
+  "CHANNELS": [
+    "AWGN",
+    "Rayleigh-block",
+    "Rayleigh-fast"
+  ],
+  "COHERENCE_CU": 128,
+  "N_REALIZATIONS": 3,
+  "ECE_BINS": 15,
+  "equalizer": "zero-forcing, perfect receiver CSI",
+  "snr_definition": "average received SNR per complex symbol, E|h|^2 = 1"
+}
