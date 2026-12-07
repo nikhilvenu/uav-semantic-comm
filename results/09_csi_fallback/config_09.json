@@ -1,0 +1,50 @@
+{
+  "SEED": 42,
+  "SNR_GRID_DB": [
+    -10,
+    -5,
+    0,
+    5,
+    10,
+    15,
+    20
+  ],
+  "CHANNELS": [
+    "AWGN",
+    "Rayleigh-block"
+  ],
+  "N_REALIZATIONS": 3,
+  "CONF_THRESHOLD": 0.95,
+  "CSI_THRESHOLD_DB": 5.0,
+  "CONF_SWEEP": [
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    0.95,
+    0.99
+  ],
+  "CSI_SWEEP_DB": [
+    -10,
+    -5,
+    0,
+    5,
+    10,
+    15,
+    20,
+    25
+  ],
+  "RANDOM_SWEEP": [
+    0.0,
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0
+  ],
+  "channel_model": "block 1 and block 2 (256 real symbols each) see independent h ~ CN(0,1); zero-forcing or per-block LMMSE with perfect receiver CSI; no CSI at the transmitter",
+  "snr_definition": "average received SNR per complex symbol, E|h|^2 = 1; instantaneous SNR = |h|^2 * SNR",
+  "accounting": "block 1 always sent (128 complex uses); fallback adds block 2 (128 more)",
+  "test_set": "full CIFAR-10 test set (10,000 images)"
+}
