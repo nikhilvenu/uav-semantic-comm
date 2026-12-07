@@ -1,0 +1,29 @@
+Device: cpu | torch 2.15.0+cu132 | Linux-6.18.44-fc-v1300-x86_64-with-glibc2.39 | x86_64
+encoder_512 (unified / separate_512 / pixel-clf backbone)  params 2,469,376  FLOPs    83.23 M  lat  1.767 ms (1 thr)  0.864 ms (all)
+encoder_256 (separate_256)                                 params 1,420,544  FLOPs    81.13 M  lat  1.527 ms (1 thr)  0.848 ms (all)
+classifier_512                                             params   133,898  FLOPs     0.27 M  lat  0.022 ms (1 thr)  0.018 ms (all)
+classifier_256                                             params    68,362  FLOPs     0.14 M  lat  0.017 ms (1 thr)  0.017 ms (all)
+pixel_classifier (full, ground)                            params 2,603,274  FLOPs    83.50 M  lat  1.851 ms (1 thr)  0.946 ms (all)
+JPEG q= 5: encode 0.047 ms, decode 0.082 ms
+JPEG q=10: encode 0.047 ms, decode 0.069 ms
+JPEG q=20: encode 0.047 ms, decode 0.069 ms
+JPEG q=30: encode 0.063 ms, decode 0.093 ms
+JPEG q=50: encode 0.059 ms, decode 0.070 ms
+JPEG q=75: encode 0.048 ms, decode 0.086 ms
+JPEG q=90: encode 0.064 ms, decode 0.072 ms
+                                system  complex_channel_uses  uav_params  uav_flops  uav_compute_ms  ground_params  ground_compute_ms  airtime_ms_at_1MBd  end_to_end_ms_at_1MBd
+             unified (256 or 512 mode)                   128     2469376   83230720        1.767297         133898           0.021865               0.128               1.917162
+             unified (256 or 512 mode)                   256     2469376   83230720        1.767297         133898           0.021865               0.256               2.045162
+                          separate_256                   128     1420544   81133568        1.526620          68362           0.016904               0.128               1.671524
+                          separate_512                   256     2469376   83230720        1.767297         133898           0.021865               0.256               2.045162
+JPEG + channel code + pixel classifier                   128           0          0        0.047701        2603274           1.923619               0.128               2.099320
+JPEG + channel code + pixel classifier                   256           0          0        0.047701        2603274           1.923619               0.256               2.227320
+ quality  encode_ms_median  decode_ms_median  payload_bits_mean  psnr_db_mean  complex_uses_needed_at_10dB  airtime_ms_at_1MBd  tx_energy_uJ_at_1MBd  airtime_ms_at_20MBd  tx_energy_uJ_at_20MBd
+       5             0.047             0.082            367.802        20.906                      107.186               0.107                10.719                0.005                  0.536
+      10             0.047             0.069            594.158        23.340                      172.617               0.173                17.262                0.009                  0.863
+      20             0.047             0.069            930.332        25.579                      269.793               0.270                26.979                0.013                  1.349
+      30             0.063             0.093           1192.768        26.820                      345.654               0.346                34.565                0.017                  1.728
+      50             0.059             0.070           1609.455        28.341                      466.104               0.466                46.610                0.023                  2.331
+      75             0.048             0.086           2362.313        30.484                      683.729               0.684                68.373                0.034                  3.419
+      90             0.064             0.072           3855.744        33.721                     1115.427               1.115               111.543                0.056                  5.577
+Saved to /tmp/run08/results/08_complexity

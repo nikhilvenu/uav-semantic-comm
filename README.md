@@ -21,6 +21,7 @@ E. Grassucci, S. Barbarossa, and D. Comminiello, "Generative Semantic Communicat
 | `notebooks/06_terminal/` | Same experiment as a terminal script (`python run_06_jpeg_baseline.py --project-dir <dir>`), plus `requirements.txt` |
 | `notebooks/07_Rayleigh_and_Learned_Baselines.ipynb` | Unified and separately trained 256/512 models under AWGN, block and fast Rayleigh fading, with calibration (ECE) |
 | `notebooks/07_terminal/` | Terminal version of notebook 07 (evaluation only, needs the trained checkpoints) |
-| `results/06_jpeg_baseline/`, `results/07_rayleigh_learned/` | CSVs, figures, configs and run logs from the runs |
+| `notebooks/08_Complexity.ipynb`, `notebooks/08_terminal/` | Parameters, FLOPs, batch-1 latency (UAV side vs ground side), JPEG codec time, airtime and transmit energy |
+| `results/06_jpeg_baseline/`, `results/07_rayleigh_learned/`, `results/08_complexity/` | CSVs, figures, configs and run logs from the runs |
 
 Datasets and `.pth` checkpoints are not in git; they live in the team Google Drive folder (`checkpoints/` and `results/`).

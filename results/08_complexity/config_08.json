@@ -1,0 +1,22 @@
+{
+  "device": "cpu",
+  "torch": "2.15.0+cu132",
+  "platform": "Linux-6.18.44-fc-v1300-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "cpu_threads_all": 4,
+  "reps": 500,
+  "n_images_jpeg": 500,
+  "symbol_rates": [
+    1000000.0,
+    20000000.0
+  ],
+  "p_tx_w": 0.1,
+  "side_bits": 3,
+  "notes": [
+    "FLOPs from torch.utils.flop_counter (conv + linear only; 1 MAC = 2 FLOPs; BN/ReLU/pool not counted)",
+    "Latency = median of batch-1 forward passes; system table uses the 1-thread number (edge-like)",
+    "Random weights: complexity depends only on architecture",
+    "Unified 256 mode runs the full 512 encoder and sends the first 256 symbols, so compute is the same as 512 mode",
+    "Energy counts transmit power only; compute energy needs a measured device power and is not modelled"
+  ]
+}
